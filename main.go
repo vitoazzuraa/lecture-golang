@@ -5,5 +5,5 @@ import "fmt"
 func main() {
 	fmt.Println("Hello World😁")
 
-	fmt.Printf(`Halo Dunia😁`)
+	fmt.Printf("Halo Dunia😁\n")
 }
